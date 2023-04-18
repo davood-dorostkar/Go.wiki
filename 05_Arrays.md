@@ -1,0 +1,10 @@
+By default, when you create an array in Go, all its elements are initialized to their respective zero values. For an int type, the zero value is 0.
+```go
+var numbers [5]int
+```
+```go
+var numbers = [5]int{10, 20, 30, 40, 50}
+```
+```go
+numbers := [5]int{10, 20, 30, 40, 50}
+```
