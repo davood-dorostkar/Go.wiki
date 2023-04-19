@@ -38,5 +38,13 @@ for i <= 6 {
 ```
 ## Interrupted endless loop
 ```go
-
+for {
+	var input int
+	fmt.Scanln(&input)
+	if input == -1 {
+		break
+	} else {
+		fmt.Printf("you entered: %v\n", input)
+	}
+}
 ```
