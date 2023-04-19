@@ -1,5 +1,4 @@
 ## Dictionary
-### Define
 note that the last comma is mandatory
 ```go
 var level = map[string]int{
@@ -7,7 +6,6 @@ var level = map[string]int{
 	"b:": 2,
 }
 ```
-### Usage
 ```go
 level["a"]
 ```
@@ -17,7 +15,8 @@ type Car struct{
 	length int
 	mass float32
 }
-
+```
+```go
 var benz Car
 benz.length = 4
 ```
