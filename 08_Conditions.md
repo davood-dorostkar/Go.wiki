@@ -14,3 +14,14 @@ if in < 20 {
 && // and
 || // or
 ```
+## Switch
+```go
+switch input {
+case 1:
+	fmt.Println("low value")
+case 2:
+	fmt.Println("mid value")
+default:
+	fmt.Println("high value")
+}
+```
