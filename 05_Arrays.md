@@ -6,5 +6,8 @@ var numbers [5]int
 var numbers = [5]int{10, 20, 30, 40, 50}
 ```
 ```go
+var numbers = []int{10, 20, 30, 40, 50}
+```
+```go
 numbers := [5]int{10, 20, 30, 40, 50}
 ```
