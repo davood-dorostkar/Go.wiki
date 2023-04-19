@@ -27,4 +27,16 @@ for index, value := range nums {
 	fmt.Printf("%v, %v\n", index, value)
 }
 ```
-## 
+## while
+there is no while in go, but you can imitate it:
+```go
+i := 0
+for i <= 6 {
+	fmt.Println(i)
+	i++
+}
+```
+## Interrupted endless loop
+```go
+
+```
