@@ -17,6 +17,8 @@ const message string = "Hello, world!"
 var (
     name string = "John"
     age int = 30
+)
+const (
     address string = "123 Main St"
 )
 ```
