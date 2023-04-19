@@ -11,6 +11,7 @@ var message *string
 ```
 ```go
 const message = "Hello, world!"
+const message string = "Hello, world!"
 ```
 ```go
 var (
