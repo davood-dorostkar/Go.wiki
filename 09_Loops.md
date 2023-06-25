@@ -1,7 +1,6 @@
 ## for
-the condition check is different from C++. in this example, the loop is executed 5 times (if you use `i < 5` it will be executed 4 times)
 ```go
-for i := 0; i <= end; i++ {
+for i := 0; i < end; i++ {
 	fmt.Println(i)
 }
 ```
