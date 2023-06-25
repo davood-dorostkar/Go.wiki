@@ -27,3 +27,20 @@ this one is only possible inside a function, not in the root scope:
 message := "Hello, world!"
 count := 42
 ```
+## Restrictions
+you cannot declare and define the a variable in the same scope like:
+```go
+var	name string;
+name = "david";
+```
+you cannot leave a `const` without value like:
+```go
+const count int;
+```
+you cannot declare a variable inside a function and not use it like:
+```go
+func main(){
+	var dir int = 200;
+	fmt.Println(num);
+}
+```
